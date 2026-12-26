@@ -100,4 +100,4 @@ Stop if memory runs low or `swapoff` fails.
 
 ## License
 
-[MIT](LICENSE) © 2026 TrueNight
+[MIT](LICENSE) © 2026 Mike Frolov <mike@frolov.dev>
