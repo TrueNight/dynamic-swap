@@ -97,3 +97,7 @@ Active files remain in use. To reclaim their space, check `free -h` first.
 Run `sudo swapoff` with one managed file path at a time, then confirm
 the path has disappeared from `swapon --show` before deleting the file.
 Stop if memory runs low or `swapoff` fails.
+
+## License
+
+[MIT](LICENSE) © 2026 TrueNight
