@@ -1,0 +1,10 @@
+# Grow when MemAvailable + SwapFree falls below this threshold.
+grow_below_gib = 6
+chunk_gib = 2
+max_total_gib = 24
+disk_reserve_gib = 15
+
+# Shrink after MemAvailable stays above the threshold for the full hold time.
+shrink_above_gib = 10
+hold_seconds = 600
+cooldown_seconds = 60
