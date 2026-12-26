@@ -1,0 +1,22 @@
+[Unit]
+Description=Grow and shrink Linux swap files on demand
+After=swap.target
+
+[Service]
+ExecStart=/usr/local/sbin/dynamic-swap
+Restart=on-failure
+RestartSec=5
+UMask=0077
+OOMScoreAdjust=-900
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_SYS_ADMIN
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+
+[Install]
+WantedBy=multi-user.target
